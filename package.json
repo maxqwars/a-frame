@@ -1,14 +1,28 @@
 {
-  "name": "mizuhiki",
-  "private": true,
+  "name": "a-frame",
   "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+  "private": true,
+  "description": "A-Frame — Open Source & modern AniLiberty-compatible API web client.",
+  "keywords": [
+    "web",
+    "typescript",
+    "react",
+    "metaform",
+    "api client"
+  ],
+  "homepage": "https://github.com/maxqwars/a-frame#readme",
+  "bugs": {
+    "url": "https://github.com/maxqwars/a-frame/issues",
+    "email": "maxqwars@gmail.com"
   },
+  "license": "MIT",
+  "author": "Maksim \"maxqwars\" Maksimenko <maxqwars@gmail.com> (https://github.com/maxqwars)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxqwars/a-frame.git"
+  },
+  "type": "module",
+  "scripts": {},
   "dependencies": {
     "classnames": "^2.5.1",
     "dayjs": "^1.11.21",
