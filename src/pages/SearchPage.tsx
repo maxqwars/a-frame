@@ -1,7 +1,7 @@
 import { Container } from '@/components/Container';
 import { Section } from '@/components/Section';
 import { CommonPageLayout } from '@/layout';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { SearchViewer } from '@/containers/SearchViewer';
 
 const SearchPage = () => {

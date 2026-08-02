@@ -1,8 +1,8 @@
 import { ThemeContext } from '@/context/ThemeContext';
 import cn from 'classnames';
 import { useContext } from 'react';
-import { ChevronLeft, ChevronRight } from 'react-feather';
-import { Link } from 'react-router-dom';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { Link } from 'react-router';
 
 type CatalogViewerPaginationProps = {
   currentPage: number;

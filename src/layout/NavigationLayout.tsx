@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router';
 
 import { Navbar, NavbarLink } from '@/components/Navbar';
 import logo from '@/assets/mizuhiki-logo.svg';

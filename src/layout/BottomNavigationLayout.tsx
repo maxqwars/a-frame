@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Home, Film, Bookmark, Settings } from 'react-feather';
+import { Home, Film, Bookmark, Settings } from 'lucide-react';
 
 import { BottomNavigation, BottomNavigationItem } from '@/components/BottomNavigation';
 

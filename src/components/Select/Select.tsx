@@ -2,7 +2,7 @@
 import { useState, useRef, useEffect, useContext, MouseEventHandler } from 'react';
 import cn from 'classnames';
 import { ThemeContext } from '@/context/ThemeContext';
-import { ChevronDown } from 'react-feather';
+import { ChevronDown } from 'lucide-react';
 import SelectOption from './SelectOption';
 
 import './Select.css';

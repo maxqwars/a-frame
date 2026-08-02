@@ -3,7 +3,7 @@ import { Section } from '@/components/Section';
 import { CatalogViewer } from '@/containers/CatalogViewer';
 import { CommonPageLayout } from '@/layout';
 
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 
 const CatalogPage = () => {
   const [searchParams] = useSearchParams();

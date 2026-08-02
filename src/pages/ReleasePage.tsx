@@ -1,4 +1,4 @@
-import { useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router';
 
 import CommonPageLayout from '@/layout/CommonPageLayout';
 import { Section } from '@/components/Section';

@@ -1,7 +1,7 @@
 /* eslint-disable jsx-a11y/click-events-have-key-events */
 /* eslint-disable jsx-a11y/no-static-element-interactions */
 import { PosterImage } from '@/components/PosterImage';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import cn from 'classnames';
 import { ThemeContext } from '@/context/ThemeContext';
 import { useContext } from 'react';

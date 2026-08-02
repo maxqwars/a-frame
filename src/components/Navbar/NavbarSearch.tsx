@@ -1,8 +1,8 @@
 import cn from 'classnames';
 import { ChangeEvent, FormEvent, useContext, useState } from 'react';
-import { Search } from 'react-feather';
+import { Search } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 import { ThemeContext } from '@/context/ThemeContext';
 

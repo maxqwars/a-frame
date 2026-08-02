@@ -1,7 +1,7 @@
 import { ReactNode, useContext } from 'react';
 import cn from 'classnames';
 import { ThemeContext } from '@/context/ThemeContext';
-import { useHref, useLocation, useNavigate } from 'react-router-dom';
+import { useHref, useLocation, useNavigate } from 'react-router';
 
 type BottomNavigationItemProps = {
   to: string;
