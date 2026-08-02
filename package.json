@@ -10,7 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@maxqwars/metaform": "^1.0.9",
     "classnames": "^2.3.2",
     "dayjs": "^1.11.9",
     "react": "^19.2.8",
