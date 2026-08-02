@@ -22,7 +22,11 @@
     "url": "git+https://github.com/maxqwars/a-frame.git"
   },
   "type": "module",
-  "scripts": {},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "classnames": "^2.5.1",
     "dayjs": "^1.11.21",
